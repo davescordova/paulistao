@@ -37,7 +37,7 @@ CHAINS = 4
 SEED = 42
 
 # Chained prior settings (shrink chosen in the Paulistao_2027.ipynb backtest)
-SHRINK = 0.5
+SHRINK = 0.9
 RETURNING_SD = 0.25
 PROMOTED_SD = 0.35
 FIRST_SEASON_SD = 1.0
