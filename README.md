@@ -75,8 +75,6 @@ Walk-forward test (each round or knockout stage predicted only with matches play
 | Rounds 5–8 | 1.194 | 1.062 |
 | Knockout | 1.123 | 0.889 |
 
-For reference, a uniform 1/3 guess scores 1.099 and the historical home/draw/away frequency 1.061. With only 8 rounds, a model that starts from zero never has enough matches to beat a uniform guess, which is why carrying strengths over matters more here than in the Brasileirão.
-
 ## 🤖 Automation
 
 A [GitHub Actions workflow](.github/workflows/update.yml) runs every day at **06:17 (Brasília)**:
