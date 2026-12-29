@@ -1,0 +1,8 @@
+# Local outputs of the notebook and helper files
+2027/
+repositorio/
+*.patch
+site/
+__pycache__/
+.ipynb_checkpoints/
+desktop.ini
