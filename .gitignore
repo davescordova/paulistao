@@ -1,0 +1,12 @@
+# Local work kept out of the repository
+Paulistao_2027.ipynb
+paulistao_2027_tabela.csv
+paulistao_2022_2026.csv
+2027/
+repositorio/
+brasileirao-fix/
+*.patch
+site/
+__pycache__/
+.ipynb_checkpoints/
+desktop.ini
